@@ -8,6 +8,6 @@
     "deploy": "wrangler pages deploy public --project-name=tampadev-signin-demo"
   },
   "devDependencies": {
-    "wrangler": "^3"
+    "wrangler": "^4"
   }
 }
